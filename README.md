@@ -3,7 +3,7 @@
 🔍 *Aspiring Software Developer* | 💻 *Java | Python Enthusiast*  
 📍 Puducherry, India  
 📧 chandrans770@gmail.com | 📱 +91 63746 47105  
-🔗 [LinkedIn](https://www.linkedin.com/in/siva-chandran) | 🌐 [GitHub](https://github.com/Sivachandran-gif)
+🔗 [LinkedIn](https://www.linkedin.com/in/siva-chandran-123334290) | 🌐 [GitHub](https://github.com/Sivachandran-gif)
 
 ---
 
